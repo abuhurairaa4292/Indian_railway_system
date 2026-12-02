@@ -1,0 +1,35 @@
+# #LIST
+states = ["Maharastra","Kerala","Punjab","tamil Nadu","Gujarat"]
+
+# print("Original List:", states)
+
+# # Add elements
+# states.append("Karnataka")
+# states.insert(2, "rajasthan")  #insert at index
+# print("after Append & Insert:",states)
+
+# Extend with another list
+# states.extend(["Goa", "Bihar"])
+# print("After Extend:", states)
+
+# # Remove elements
+# states.remove("Punjab")    # remove specific element
+# popped = states.pop()      # remove last element
+# print("Remove Element:", popped)
+# print("After Remove & pop:", states)
+
+#Sorting & Reversing
+states.sort()
+print("Sorted List:",states)
+states.reverse()
+print("Reversed List:", states)
+
+# Index & Count
+print("Index of Kerala:", states.index("Kerala"))
+print("Count of Kerala:",states.count("Kerala"))
+
+# copy & Clear
+copy_states = states.copy()
+print("Copied List:", copy_states)
+states.clear()
+print("Cleared List:",states)

@@ -6,53 +6,144 @@ ticket_price = 2450.50
 is_ac_available = True
 seat_numbers = [1 ,2 ,3 ,4, 5]
 
-# Showing the Details using print Function
+# # Showing the Details using print Function
 
-# print("Train Name: ",train_name)
-# print("Train Number: ",train_number)
-# print("Ticket Price: ",ticket_price)
-# print("AC Availability: ",is_ac_available)
-# print("Seat Numbers: ",seat_numbers)
+# # print("Train Name: ",train_name)
+# # print("Train Number: ",train_number)
+# # print("Ticket Price: ",ticket_price)
+# # print("AC Availability: ",is_ac_available)
+# # print("Seat Numbers: ",seat_numbers)
 
-# Show The data type of the variables using type function
+# # Show The data type of the variables using type function
 
-print("The data type of train_name: ",type(train_name))
-print("The data type of train_number: ",type(train_number))
-print("the data type of ticket price: ",type(ticket_price))
-print("the data typr of is_ac_available: ",type(is_ac_available))
-print("the data type of seat_numbers: ",type(seat_numbers))
+# print("The data type of train_name: ",type(train_name))
+# print("The data type of train_number: ",type(train_number))
+# print("the data type of ticket price: ",type(ticket_price))
+# print("the data typr of is_ac_available: ",type(is_ac_available))
+# print("the data type of seat_numbers: ",type(seat_numbers))
 
-  # Getting passenger information
-print("=== Indian railway Booking system ===")
-passenger_name = input("Enter passenger name: ")
-age = int(input("Enter age: "))
-destination = input("Enter destination: ")
+#   # Getting passenger information
+# print("=== Indian railway Booking system ===")
+# passenger_name = input("Enter passenger name: ")
+# age = int(input("Enter age: "))
+# destination = input("Enter destination: ")
 
-# Display booking confirmation
-print("/n=== Booking Details === ")
-print(f"Passenger: {passenger_name}")
-print(f"Age: {age}")
-print(f"Destination: {destination}")
-print(f"Booking Confirmed!") 
+# # Display booking confirmation
+# print("/n=== Booking Details === ")
+# print(f"Passenger: {passenger_name}")
+# print(f"Age: {age}")
+# print(f"Destination: {destination}")
+# print(f"Booking Confirmed!") 
 
-#Arthimetic opratiors
+# #Arthimetic opratiors
 
-base_price = 1500
-service_charge = 100
-total_price = base_price + service_charge
+# base_price = 1500
+# service_charge = 100
+# total_price = base_price + service_charge
 
-print(f"Base Price: ₹{base_price}")
-print(f"Service charge: ₹{service_charge}")
-print(f"Total price: ₹{total_price}")
+# print(f"Base Price: ₹{base_price}")
+# print(f"Service charge: ₹{service_charge}")
+# print(f"Total price: ₹{total_price}")
 
-#Comparison operators
-passenger_age = 25
-senior_citizen_age = 60
-is_senior = passenger_age >= senior_citizen_age
+# #Comparison operators
+# passenger_age = 25
+# senior_citizen_age = 60
+# is_senior = passenger_age >= senior_citizen_age
 
-print(f"/nIs passenger senior citizen? {is_senior}")
+# print(f"/nIs passenger senior citizen? {is_senior}")
 
+# Cotrol Flow - if Statemets
 
+#Age based Pricigs
+
+# age = int(input("Enter passeger age: "))
+
+# if age < 5:
+#     price = 0
+#     category = "Infant (Free)"
+# elif age < 12:
+#     price = 750
+#     category = "child (50% discount)"
+# elif age >= 60:
+#     price = 1200
+#     category ="Senior Citizen (20% discount)"
+# else:
+#     price = 1500
+#     category = "adult"
+
+# print(f"Category: {category}")
+# print(f"Ticket price: ₹{price}")
+
+# # From Loop - display available trains
+
+# trains = [
+#     {"name": "Rajdhani Express",
+#      "number":12301,
+#      "destination":"new delhi"},
+#      {"name": "shatabi Express",
+#       "number":12001,
+#       "destination":"Channai"},
+#       {"name": "Duronto Experess",
+#        "number":12291,
+#        "destination":"Mumbai"}
+# ]
+
+# print("available Train: ")
+# for train in trains:
+#     print(f"{train['number']} - {train['name']} to {train['destination']}")
+
+# While Loop - Booking System Menu
+
+# print("/n===Booking Menu ===")
+# choice = 0
+
+# while choice != 3:
+#     print("1. Book Ticket")
+#     print("2. Check tatus")
+#     print("3. Exit")
+#     choice = int(input("Enter your choice: "))
+
+#     if choice == 1:
+#         print("Booking Ticket ......")
+#     elif choice == 2:
+#         print("checking Stauus")
+#     elif choice ==3:
+#         print("Thank you for using Indian Railways!")
+#     else:
+#         print("Invalid choice!")
+
+def greet(name="Guest"):
+    print(f"Hello! {name}! How are you?")
+
+    greet("abu Huraira")
+def welcome():
+    print("Welcome to the Professional Course!!")
+    print("Lets Learn Data Science!!")
+
+    welcome()
+
+ 
+def age_verification():
+    age = int(input("Enter your agr: "))
+
+    if age>=18:
+        print("Application for the License!!")
+
+    else:
+        print("Try Again Next Time")
+
+age_verification()
+
+def login(user_name):
+   password=input("Enter you Password: ")
+   while password != "huraira00":
+        print("Wrong Password!!")
+        password = input("Enter your Password!: ")
+
+   else:
+        print("Welcome", user_name)
+
+login("Abu Huraira") 
 
 
 
