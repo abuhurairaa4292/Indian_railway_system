@@ -112,38 +112,59 @@ seat_numbers = [1 ,2 ,3 ,4, 5]
 #     else:
 #         print("Invalid choice!")
 
-def greet(name="Guest"):
-    print(f"Hello! {name}! How are you?")
+# def greet(name="Guest"):
+#     print(f"Hello! {name}! How are you?")
 
-    greet("abu Huraira")
-def welcome():
-    print("Welcome to the Professional Course!!")
-    print("Lets Learn Data Science!!")
+#     greet("abu Huraira")
+# def welcome():
+#     print("Welcome to the Professional Course!!")
+#     print("Lets Learn Data Science!!")
 
-    welcome()
+#     welcome()
 
  
-def age_verification():
-    age = int(input("Enter your agr: "))
+# def age_verification():
+#     age = int(input("Enter your agr: "))
 
-    if age>=18:
-        print("Application for the License!!")
+#     if age>=18:
+#         print("Application for the License!!")
 
-    else:
-        print("Try Again Next Time")
+#     else:
+#         print("Try Again Next Time")
 
-age_verification()
+# age_verification()
 
-def login(user_name):
-   password=input("Enter you Password: ")
-   while password != "huraira00":
-        print("Wrong Password!!")
-        password = input("Enter your Password!: ")
+# def login(user_name):
+#    password=input("Enter you Password: ")
+#    while password != "huraira00":
+#         print("Wrong Password!!")
+#         password = input("Enter your Password!: ")
 
-   else:
-        print("Welcome", user_name)
+#    else:
+#         print("Welcome", user_name)
 
-login("Abu Huraira") 
+# login("Abu Huraira")
+ 
+# Ticket Booking
 
+def book_ticket(passenger_name,age,destination,class_type = "Sleeper"):
+    ticket = {
+        "Passenger Name": passenger_name,
+        "Age":age,
+        "Destination":destination,
+        "Booking ID":f"BK{hash(passenger_name)% 10000:04d}"
+    
+    }
+    return ticket
+def get_passenger_detail(*arge,**kwarge):
+    print("Positional arguments: ", args)
+    print("Keyword arguments: ",kwargs)
 
+ticket1 = book_ticket("Rahul Kumar",28,"Mumbai")
+ticket2 = book_ticket("Priya Singh", 32,"Delhi","AC 3 Tier")
+
+print("/nTicket 1: ",ticket1)
+print("Ticket 2: ",ticket2)
+
+get_passenger_details("Rahul",28,"Mumbai,class_type = sleeper")
 

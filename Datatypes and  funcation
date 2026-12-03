@@ -19,17 +19,99 @@ states = ["Maharastra","Kerala","Punjab","tamil Nadu","Gujarat"]
 # print("After Remove & pop:", states)
 
 #Sorting & Reversing
-states.sort()
-print("Sorted List:",states)
-states.reverse()
-print("Reversed List:", states)
+# states.sort()
+# print("Sorted List:",states)
+# states.reverse()
+# print("Reversed List:", states)
 
-# Index & Count
-print("Index of Kerala:", states.index("Kerala"))
-print("Count of Kerala:",states.count("Kerala"))
+# # Index & Count
+# print("Index of Kerala:", states.index("Kerala"))
+# print("Count of Kerala:",states.count("Kerala"))
 
-# copy & Clear
-copy_states = states.copy()
-print("Copied List:", copy_states)
-states.clear()
-print("Cleared List:",states)
+# # copy & Clear
+# copy_states = states.copy()
+# print("Copied List:", copy_states)
+# states.clear()
+# print("Cleared List:",states)
+
+# TUPLE
+# cities = ("Mumbau", "Delhi", "Chennai", "Bengaluru", "Kolkata", "Mumbai")
+
+# print("Tuple:", cities)
+
+# #count
+# print("Count of Mumbai:",cities.count("mumbai"))
+
+# #Index
+# print("Index of chennai:",cities.index("Chennai"))
+
+# #Length
+# print("Length:", len(cities))
+
+# #Membership
+# print("Delhi in tuple?", "Delhi" in cities)
+
+# #Main & Max (alphabetical)
+# print("Min:", min(cities))
+# print("Max:", max(cities))
+
+#DICTIONARY
+# capitals = {
+#     "Maharstra": "Mumbai",
+#     "Kerala": "Thiruvananthapuram",
+#     "Tamil Nadu": "Chennai",
+#     "Gujarat": "Gandhinagar"
+# }
+
+# print("Dictionary:",capitals)
+
+# #Get & Access
+# print("Capital of Kerala:", capitals.get("Kerala"))
+
+# #Key, values, Item
+# print("State:",capitals.keys())
+# print("Capitals:", capitals.values())
+# print("pairs:", capitals.items())
+
+# # Update & add
+# capitals.update({"Karnataka": "Bengaluru"})
+# capitals["Punjab"] = "Chandigarh"
+# print("after Update:", capitals)
+
+# #Remove
+# capitals.pop("Tamil Nadu")      #remove by key
+# capitals.popitem()               
+# print("After pop & Popiten:", capitals)
+
+# #copy & Clear
+# copy_caps = capitals.copy()
+# capitals.clear()
+# print("capital", copy_caps)
+# print("clerd)
+
+
+#SET
+languages = {"Hindi", "English", "Marathi", "Tamil", "Telugu"}
+
+print("Original Set", languages)
+
+#add & Remove
+languages.add("Gujarati")
+languages.discard("English")
+print("After add & Discard:", languages)
+
+# Remove (Error if not Present)
+languages.remove ("Hindi")
+
+#Set Operations
+south = {"Tamil", "Telugu", "Kannada"}
+print("Union:", languages.union(south))
+print("Intersection:", languages.intersection(south))
+print("difference:",languages.difference(south))
+print("Symmetric Didderence:", languages.symmetric_difference(south))
+
+#Copy &clear
+copy_lang = languages.copy()
+languages.clear()
+print("Copied:",copy_lang)
+print("Cleared", languages)

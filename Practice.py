@@ -113,23 +113,58 @@ seat_number = [1,2,3,4,5]
 
 #     print("Correct Guess!!")
 
-  def greet():
-    print("Hello Mister/Miss!!")
+#   def greet():
+#     print("Hello Mister/Miss!!")
 
- greet()
+#  greet()
 
- def greet():
-   name=input("Enter your name!: ")
-   print(f"Hello! {name}! How are you?")
+#  def greet():
+#    name=input("Enter your name!: ")
+#    print(f"Hello! {name}! How are you?")
 
-   greet()
+#    greet()
 
-def greet(name):
-     print(f"Hello! {name}! How are you?")
+# def greet(name):
+#      print(f"Hello! {name}! How are you?")
 
-     greet("Abu Huraira")
+#      greet("Abu Huraira")
 
-    
+# def add(a,b):
+#   return a+b
+
+# def multiply(x,y):
+#   print(x*y)
+
+# add(2,3)
+# multiply(2,3)
+
+# print("Add: ",add(2,3))
+# print("Multiply: ", multiply(2,3))
+
+# def student(name,age):
+#   print(f"{name} is {age} years old!")
+
+# student(age=21,name="ABu Huraira")
+
+# def total_score(*marks):
+#     print("Marks: ",marks)
+#     print("Total Score: ",sum(marks))
+#     import numpy as np
+#     print("Percentage: ",np.mean(marks))
+# total_score(85,97,99)
+
+# def employee_details(**details):
+#    for key,value in details.items():
+#       print(key,":",value)
+
+# employee_details(
+#    Emp_name="Abu Huraira",
+#    Age = 27,
+#    departement="IT",
+#    salary = "10K"
+# )      
+
+
 
 
 
